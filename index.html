@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b08">
+  <meta name="description" content="KEKANA.DEV builds modern, responsive websites, online stores and digital solutions for South African businesses. Designed to impress. Built with security in mind.">
+  <meta name="keywords" content="web development South Africa, website design, ecommerce websites, business websites, KEKANA.DEV, website security">
+  <meta name="author" content="Katlego Kekana">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KEKANA.DEV | Websites that work">
+  <meta property="og:description" content="Modern websites, online stores and digital solutions. Designed to impress. Built with security in mind.">
+  <meta property="og:url" content="https://kekana-dev.kekanadev.workers.dev/">
+  <title>KEKANA.DEV | Websites that work</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23070b08'/%3E%3Ctext x='50' y='67' font-size='58' text-anchor='middle' font-family='Arial' font-weight='bold' fill='%23a3ff12'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#070b08;--panel:#0d1510;--panel2:#101b14;--line:#243329;--text:#f3f7f3;--muted:#a5b2a8;--green:#a3ff12;--green2:#75d900;--max:1160px;--radius:20px;--shadow:0 20px 70px #0008}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:linear-gradient(#a3ff1208 1px,transparent 1px),linear-gradient(90deg,#a3ff1208 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,#000,transparent 82%)}
+    a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.mono{font-family:"DM Mono",monospace}.eyebrow{color:var(--green);font:500 .76rem "DM Mono",monospace;letter-spacing:.13em;text-transform:uppercase}.section{padding:100px 0}.section-head{max-width:720px;margin-bottom:42px}.section-head h2{font:700 clamp(2rem,4vw,3.4rem)/1.08 "Space Grotesk",sans-serif;letter-spacing:-.045em;margin:12px 0}.section-head p{color:var(--muted);font-size:1.05rem;max-width:650px}.accent{color:var(--green)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:11px;border:1px solid var(--line);font-weight:800;transition:.2s;cursor:pointer}.btn-primary{background:var(--green);border-color:var(--green);color:#071006}.btn-primary:hover{background:#bdff5a;transform:translateY(-2px);box-shadow:0 10px 35px #a3ff1230}.btn-ghost{background:#ffffff08}.btn-ghost:hover{border-color:var(--green);color:var(--green)}.tag{display:inline-flex;border:1px solid #a3ff1240;color:var(--green);padding:5px 9px;border-radius:999px;font:500 .7rem "DM Mono",monospace}
+    header{position:sticky;top:0;z-index:50;background:#070b08e8;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px}.logo{font:700 1.35rem "Space Grotesk",sans-serif;letter-spacing:-.06em}.logo span{color:var(--green)}.nav-links{display:flex;align-items:center;gap:25px;color:#c4cec6;font-size:.9rem}.nav-links a:hover{color:var(--green)}.nav-cta{padding:10px 14px}.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:9px 12px}
+    .hero{min-height:690px;display:grid;align-items:center;padding:85px 0 75px;position:relative}.hero:after{content:"";position:absolute;width:550px;height:550px;right:-150px;top:-120px;background:radial-gradient(circle,#76dc001f,transparent 68%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:55px;align-items:center;position:relative;z-index:1}.hero h1{font:700 clamp(3.3rem,7.7vw,6.8rem)/.94 "Space Grotesk",sans-serif;letter-spacing:-.075em;margin:22px 0}.hero h1 span{color:var(--green)}.hero-copy{font-size:1.12rem;color:#b7c2ba;max-width:600px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}.hero-note{font: .75rem "DM Mono",monospace;color:#819087}.terminal{background:linear-gradient(145deg,#101a13,#080d0a);border:1px solid #34483a;border-radius:18px;box-shadow:var(--shadow);overflow:hidden;transform:rotate(1.5deg)}.terminal-top{height:48px;border-bottom:1px solid #29392e;display:flex;align-items:center;gap:7px;padding:0 17px;color:#a7b5aa;font: .75rem "DM Mono",monospace}.dot{width:10px;height:10px;border-radius:50%;background:#ff625d}.dot:nth-child(2){background:#ffd84d}.dot:nth-child(3){background:#55d66b}.terminal-body{padding:24px;font: .82rem/2 "DM Mono",monospace;color:#b7c7bb}.terminal-body strong{color:var(--green);font-weight:500}.terminal-line{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed #ffffff12}.terminal-line:last-child{border:0}.hero-stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px}.stat strong{display:block;font:700 1.4rem "Space Grotesk",sans-serif;color:var(--green)}.stat span{font-size:.76rem;color:var(--muted)}
+    .trust-strip{border-block:1px solid var(--line);background:#0a100c;padding:17px 0}.trust-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#aab7ad;font: .72rem "DM Mono",monospace;text-transform:uppercase;letter-spacing:.08em}.trust-inner span:before{content:"✳";color:var(--green);margin-right:9px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#101912,#0b110d);border:1px solid var(--line);border-radius:var(--radius);padding:25px;transition:.25s}.card:hover{border-color:#83c92c;transform:translateY(-4px)}.card-icon{width:46px;height:46px;border:1px solid #a3ff1244;border-radius:13px;display:grid;place-items:center;color:var(--green);font-size:1.3rem;margin-bottom:20px}.card h3{font:700 1.25rem "Space Grotesk",sans-serif;margin:0 0 8px}.card p{color:var(--muted);font-size:.92rem;margin:0}.card .small-link{display:inline-block;color:var(--green);font: .75rem "DM Mono",monospace;margin-top:20px}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:var(--panel)}.project-art{height:240px;padding:22px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 70% 20%,#a3ff1225,transparent 40%),linear-gradient(135deg,#101a13,#070b08);border-bottom:1px solid var(--line)}.browser{width:90%;height:100%;border:1px solid #48604c;border-radius:10px;background:#09100b;overflow:hidden;box-shadow:0 15px 35px #0008}.browser-bar{height:22px;background:#17251a;border-bottom:1px solid #314234;display:flex;align-items:center;padding:0 9px;gap:4px}.browser-bar i{width:5px;height:5px;background:#829482;border-radius:50%}.browser-content{padding:16px}.mock-brand{font:700 1rem "Space Grotesk";color:var(--green)}.mock-title{font:700 clamp(1.1rem,3vw,2rem)/1.1 "Space Grotesk";margin:20px 0 8px}.mock-sub{font-size:.65rem;color:#9ca99f}.mock-button{display:inline-block;background:var(--green);color:#071006;border-radius:4px;padding:5px 9px;font-size:.55rem;font-weight:800;margin-top:12px}.project-info{padding:22px}.project-info h3{margin:0 0 6px;font:700 1.2rem "Space Grotesk"}.project-info p{color:var(--muted);font-size:.9rem;margin:0 0 13px}.project-meta{display:flex;gap:8px;flex-wrap:wrap}.project-meta span{font: .67rem "DM Mono",monospace;color:#b7c5ba;border:1px solid var(--line);padding:5px 8px;border-radius:6px}
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;align-items:stretch}.price-card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:27px;display:flex;flex-direction:column}.price-card.featured{border-color:var(--green);box-shadow:0 0 0 1px #a3ff1230,0 20px 60px #a3ff120b}.popular{position:absolute;right:16px;top:16px}.price-name{font:700 1.15rem "Space Grotesk"}.price{font:700 2.6rem "Space Grotesk";letter-spacing:-.06em;margin:10px 0 0}.price small{font-size:.8rem;letter-spacing:0;color:var(--muted);font-weight:400}.price-desc{color:var(--muted);font-size:.87rem;min-height:48px}.check-list{padding:0;list-style:none;margin:20px 0 25px;flex:1}.check-list li{padding:8px 0;color:#d0d9d2;font-size:.87rem;border-bottom:1px solid #ffffff0b}.check-list li:before{content:"✓";color:var(--green);margin-right:10px}.price-card .btn{width:100%}.disclaimer{color:#87968b;font-size:.78rem;margin-top:20px}
+    .feature-table{width:100%;border-collapse:collapse;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0b120d}.feature-table th,.feature-table td{text-align:left;padding:14px 17px;border-bottom:1px solid var(--line)}.feature-table th{font: .72rem "DM Mono",monospace;color:var(--green);text-transform:uppercase;background:#101a13}.feature-table td{font-size:.9rem}.feature-table td:last-child{font-weight:700;color:var(--green);white-space:nowrap}.feature-table tr:last-child td{border:0}.table-wrap{overflow-x:auto;border-radius:14px}
+    .security{background:linear-gradient(120deg,#0d1710,#101b13 60%,#0b100c);border-block:1px solid var(--line)}.security-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.security-panel{border:1px solid #3c5a3c;border-radius:18px;padding:25px;background:#071009;box-shadow:var(--shadow)}.security-row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #ffffff12;font:.8rem "DM Mono",monospace}.security-row:last-child{border:0}.status{color:var(--green)}
+    .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.step{border-top:2px solid var(--green);padding:17px 12px 0}.step-num{font: .8rem "DM Mono",monospace;color:var(--green)}.step h3{font:700 1rem "Space Grotesk";margin:12px 0 6px}.step p{font-size:.82rem;color:var(--muted);margin:0}
+    .testimonial-note{border:1px dashed #536b50;background:#0b130d;border-radius:16px;padding:28px;color:#c0ccc3}.testimonial-note strong{color:var(--green)}
+
+    /* KEKANA.DEV client feedback */
+    .reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px 0 42px}
+    .review-card{background:linear-gradient(145deg,#101912,#0b110d);border:1px solid var(--line);border-radius:16px;padding:22px}
+    .review-stars{color:var(--green);letter-spacing:3px;font-size:1.05rem}.review-card blockquote{margin:12px 0;color:#e0e8e1}.review-meta{color:var(--muted);font-size:.8rem}.review-form-wrap{display:grid;grid-template-columns:1fr .8fr;gap:20px;align-items:start}
+    .review-panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}.review-panel h3{font:700 1.25rem 'Space Grotesk';margin:0 0 8px}.review-form{display:grid;grid-template-columns:1fr 1fr;gap:13px}.review-form .field.full{grid-column:1/-1}.review-form textarea{min-height:110px}.review-status{grid-column:1/-1;color:var(--green);font-size:.85rem;min-height:1.3em}.review-empty{border:1px dashed #536b50;border-radius:14px;padding:20px;color:var(--muted);grid-column:1/-1}
+    .review-admin{margin-top:28px;border-top:1px solid var(--line);padding-top:20px}.review-admin summary{color:var(--muted);cursor:pointer;font: .75rem 'DM Mono',monospace;text-transform:uppercase}.admin-controls{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.admin-controls input{background:#080e0a;border:1px solid #344639;border-radius:8px;padding:10px;color:white;max-width:320px}.admin-list{display:grid;gap:10px}.admin-review{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap;background:#080e0a;border:1px solid var(--line);border-radius:10px;padding:14px}.admin-review p{margin:4px 0;color:var(--muted);font-size:.85rem}.admin-actions{display:flex;gap:8px}.admin-actions button{border:1px solid var(--line);background:#101912;color:white;border-radius:8px;padding:8px 11px;cursor:pointer}.admin-actions button.approve{border-color:var(--green);color:var(--green)}
+    @media(max-width:800px){.reviews-grid{grid-template-columns:1fr 1fr}.review-form-wrap{grid-template-columns:1fr}}
+    @media(max-width:560px){.reviews-grid{grid-template-columns:1fr}.review-form{grid-template-columns:1fr}.review-form .field.full{grid-column:1}}
+
+    .faq-list{max-width:850px}.faq-item{border-bottom:1px solid var(--line)}.faq-q{width:100%;padding:20px 0;background:none;border:0;color:var(--text);text-align:left;display:flex;justify-content:space-between;gap:20px;font-weight:700;cursor:pointer}.faq-q span:last-child{color:var(--green);font-size:1.3rem}.faq-a{display:none;color:var(--muted);padding:0 35px 20px 0;font-size:.92rem}.faq-item.open .faq-a{display:block}.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}.contact-box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:25px}.contact-link{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.contact-link:last-child{border:0}.contact-link b{display:block}.contact-link small{color:var(--muted)}form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:.8rem;color:#c4d0c7;font-weight:600}.field input,.field select,.field textarea{width:100%;background:#080e0a;border:1px solid #344639;border-radius:9px;padding:12px;color:white;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green)}.field textarea{min-height:120px;resize:vertical}.form-note{grid-column:1/-1;color:#8e9d91;font-size:.75rem;margin:0}.form-submit{grid-column:1/-1;justify-self:start}
+    footer{border-top:1px solid var(--line);padding:30px 0 40px;background:#060907}.footer-main{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.footer-links{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.82rem}.footer-bottom{border-top:1px solid var(--line);margin-top:25px;padding-top:18px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#829086;font:.7rem "DM Mono",monospace}
+    .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:40;background:var(--green);color:#071006;border-radius:999px;padding:13px 17px;font-weight:800;box-shadow:0 8px 28px #0009;display:flex;gap:9px;align-items:center}.whatsapp-float:hover{transform:translateY(-3px)}.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:900px){.hero-grid,.security-grid,.contact-grid{grid-template-columns:1fr}.hero{min-height:auto}.terminal{max-width:650px;transform:none}.cards{grid-template-columns:repeat(2,1fr)}.pricing-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:650px){.wrap{width:min(100% - 30px,var(--max))}.section{padding:72px 0}.nav{height:67px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;background:#080e0a;border-bottom:1px solid var(--line);padding:18px 22px 22px;flex-direction:column;align-items:stretch;gap:15px}.nav-links.open{display:flex}.nav-cta{display:none}.hero{padding:65px 0}.hero-grid{gap:35px}.hero h1{font-size:clamp(3.2rem,16vw,5rem)}.hero-copy{font-size:1rem}.terminal-body{padding:17px;font-size:.72rem}.cards,.portfolio-grid,.pricing-grid{grid-template-columns:1fr}.project-art{height:210px}.steps{grid-template-columns:1fr 1fr}.trust-inner{font-size:.65rem}.feature-table th,.feature-table td{padding:12px;font-size:.8rem}form{grid-template-columns:1fr}.field.full,.form-note,.form-submit{grid-column:1}.whatsapp-float{right:13px;bottom:13px;padding:12px 14px;font-size:.85rem}.footer-bottom{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"ProfessionalService",
+    "name":"KEKANA.DEV",
+    "description":"Website design, web development and website security services.",
+    "telephone":"+27681328187",
+    "areaServed":{"@type":"Country","name":"South Africa"},
+    "priceRange":"ZAR R500-R2500+"
+  }
+  </script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#home" aria-label="KEKANA.DEV home">KEKANA<span>.DEV</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#work">Portfolio</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#contact">Start a project ↗</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">[ Independent web development studio // South Africa ]</div>
+        <h1>Websites that work.<br><span>Built to grow.</span></h1>
+        <p class="hero-copy">Modern websites, online stores and digital solutions for businesses ready to make a stronger first impression. Designed to impress. Built with security in mind.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Let's build yours <span>↗</span></a>
+          <a class="btn btn-ghost" href="#work">Explore projects ↓</a>
+        </div>
+        <div class="hero-note">WEB DESIGN / DEVELOPMENT / SECURITY-MINDED BUILD</div>
+        <div class="hero-stats">
+          <div class="stat"><strong>01—01</strong><span>Personal service</span></div>
+          <div class="stat"><strong>Responsive</strong><span>Mobile-first builds</span></div>
+          <div class="stat"><strong>Secure-minded</strong><span>Built with care</span></div>
+        </div>
+      </div>
+      <div class="terminal" aria-label="Code-inspired website pricing preview">
+        <div class="terminal-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span style="margin-left:8px">~/kekana.dev — services</span></div>
+        <div class="terminal-body">
+          <div style="color:#7e9382">// what we build</div>
+          <div class="terminal-line"><span>business websites</span><strong>R1,200+</strong></div>
+          <div class="terminal-line"><span>landing pages</span><strong>R500+</strong></div>
+          <div class="terminal-line"><span>online stores</span><strong>R2,000+</strong></div>
+          <div class="terminal-line"><span>booking & contact forms</span><strong>R400+</strong></div>
+          <div class="terminal-line"><span>hosting + SSL</span><strong>R150/mo</strong></div>
+          <p style="color:#91a095;margin:20px 0 0">// your next idea starts here_</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-strip"><div class="wrap trust-inner"><span>Clean modern design</span><span>Mobile-first experience</span><span>Clear upfront pricing</span><span>Security-conscious approach</span></div></div>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">01 // What we do</div><h2>Digital tools for <span class="accent">real businesses.</span></h2><p>From a focused one-page website to a complete online store, choose the solution that fits your goals. Every project starts with a clear scope and a practical plan.</p></div>
+      <div class="cards">
+        <article class="card reveal"><div class="card-icon">⌘</div><h3>Business websites</h3><p>Professional multi-page websites that explain your services, build trust and help customers contact you.</p><a class="small-link" href="#pricing">EXPLORE PACKAGES ↗</a></article>
+        <article class="card reveal"><div class="card-icon">▣</div><h3>Landing pages</h3><p>Focused pages for a product, campaign or service, designed around one clear call to action.</p><a class="small-link" href="#pricing">VIEW STARTING PRICE ↗</a></article>
+        <article class="card reveal"><div class="card-icon">◇</div><h3>E-commerce stores</h3><p>Product pages and shopping experiences to help your business sell online. Payment provider fees are separate.</p><a class="small-link" href="#pricing">VIEW STORE PACKAGE ↗</a></article>
+        <article class="card reveal"><div class="card-icon">◷</div><h3>Booking & enquiries</h3><p>Contact forms, appointment requests and booking workflows that make it easier for customers to reach you.</p><a class="small-link" href="#features">VIEW ADD-ONS ↗</a></article>
+        <article class="card reveal"><div class="card-icon">⌁</div><h3>Website care</h3><p>Hosting assistance, updates, backups and ongoing maintenance options to keep your site looked after.</p><a class="small-link" href="#monthly">MONTHLY SERVICES ↗</a></article>
+        <article class="card reveal"><div class="card-icon">⬡</div><h3>Security-minded builds</h3><p>Thoughtful form handling, secure configuration and practical website security guidance appropriate to each project.</p><a class="small-link" href="#security">OUR APPROACH ↗</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work" style="padding-top:25px">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">02 // Selected work</div><h2>Proof is better than <span class="accent">promises.</span></h2><p>A few project previews. Replace the sample cards below with approved client screenshots, accurate project descriptions and working live links as your portfolio grows.</p></div>
+      <div class="portfolio-grid">
+        <article class="project reveal">
+          <div class="project-art"><div class="browser"><div class="browser-bar"><i></i><i></i><i></i></div><div class="browser-content"><div class="mock-brand">HAUNTER PRODUCTS</div><div class="mock-title">Products made<br>to stand out.</div><div class="mock-sub">A product-focused digital storefront concept.</div><span class="mock-button">EXPLORE PRODUCTS</span></div></div></div>
+          <div class="project-info"><h3>Haunter Products</h3><p>Product website / storefront project. Add a verified project summary and the live link once you have permission to showcase it.</p><div class="project-meta"><span>WEB DESIGN</span><span>PRODUCTS</span><span>RESPONSIVE</span></div></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-art"><div class="browser"><div class="browser-bar"><i></i><i></i><i></i></div><div class="browser-content"><div class="mock-brand">YOUR BUSINESS</div><div class="mock-title">Your next<br>project goes here.</div><div class="mock-sub">Show a real website you have designed and developed.</div><span class="mock-button">VIEW PROJECT</span></div></div></div>
+          <div class="project-info"><h3>Next client project</h3><p>Use this space for another completed project, including the client's industry, your contribution and measurable outcomes if available.</p><div class="project-meta"><span>CASE STUDY</span><span>ADD YOUR WORK</span></div></div>
+        </article>
+      </div>
+      <p class="disclaimer">Portfolio note: the previews above are illustrative placeholders, not screenshots or endorsements. Only publish client work and links you are authorised to display.</p>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">03 // Transparent pricing</div><h2>Start with a plan. <span class="accent">Build from there.</span></h2><p>Starting prices in South African rand. Your final quotation depends on the agreed pages, content, integrations and functionality.</p></div>
+      <div class="pricing-grid">
+        <article class="price-card reveal"><div class="price-name">STARTER</div><div class="price">R500<small> / once-off</small></div><p class="price-desc">A clean, focused online presence for one service, product or campaign.</p><ul class="check-list"><li>One-page landing website</li><li>Responsive layout</li><li>Basic contact information</li><li>Clear call-to-action</li><li>One agreed revision round</li></ul><a class="btn btn-ghost" href="#contact" data-package="Starter landing page">Choose Starter ↗</a></article>
+        <article class="price-card featured reveal"><span class="tag popular">POPULAR STARTING POINT</span><div class="price-name">BUSINESS</div><div class="price">R1,200<small>+ / once-off</small></div><p class="price-desc">A professional multi-page website for a growing business.</p><ul class="check-list"><li>3–5 pages</li><li>Mobile-friendly design</li><li>Business information & services</li><li>Social links and contact details</li><li>Basic on-page SEO setup</li><li>One agreed revision round</li></ul><a class="btn btn-primary" href="#contact" data-package="Business website">Choose Business ↗</a></article>
+        <article class="price-card reveal"><div class="price-name">E-COMMERCE</div><div class="price">R2,000<small>+ / once-off</small></div><p class="price-desc">A starting point for businesses ready to showcase and sell products online.</p><ul class="check-list"><li>Storefront setup</li><li>Product catalogue setup (scope agreed)</li><li>Shopping cart functionality</li><li>Mobile-friendly store layout</li><li>Payment integration quoted to scope</li><li>Testing before launch</li></ul><a class="btn btn-ghost" href="#contact" data-package="E-commerce website">Discuss a store ↗</a></article>
+      </div>
+      <p class="disclaimer">Prices are starting rates, not fixed quotes. Domain registration, paid themes/plugins, payment gateway charges, third-party subscriptions, copywriting and extensive product uploads are not included unless stated in your quotation.</p>
+    </div>
+  </section>
+
+  <section class="section" id="features" style="padding-top:25px">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">04 // Custom features</div><h2>Add the features <span class="accent">you actually need.</span></h2><p>Optional once-off add-ons. Some features depend on third-party services or more complex development, so the final scope is confirmed before work begins.</p></div>
+      <div class="table-wrap reveal"><table class="feature-table"><thead><tr><th>Feature</th><th>Starting price</th></tr></thead><tbody>
+        <tr><td>WhatsApp chat button</td><td>R100</td></tr><tr><td>Social media links</td><td>R100</td></tr><tr><td>Custom logo integration</td><td>R100</td></tr><tr><td>FAQ section</td><td>R150</td></tr><tr><td>Testimonials section</td><td>R150</td></tr><tr><td>Google Maps integration</td><td>R150</td></tr><tr><td>Custom 404 error page</td><td>R150</td></tr><tr><td>Image gallery</td><td>R200</td></tr><tr><td>Extra website page</td><td>R200</td></tr><tr><td>Spam protection setup</td><td>R200</td></tr><tr><td>Newsletter subscription form</td><td>R250</td></tr><tr><td>Photo / video integration</td><td>R250</td></tr><tr><td>Form validation & hardening</td><td>R250</td></tr><tr><td>Google Analytics integration</td><td>R250</td></tr><tr><td>Discount coupon system</td><td>R300</td></tr><tr><td>Custom animations</td><td>R300</td></tr><tr><td>Dark / light mode</td><td>R300</td></tr><tr><td>Customer reviews & ratings</td><td>R350</td></tr><tr><td>Basic SEO setup</td><td>R350</td></tr><tr><td>Security headers configuration</td><td>R350</td></tr><tr><td>Website speed optimisation</td><td>R400</td></tr><tr><td>Login protection setup</td><td>R400</td></tr><tr><td>Online booking system</td><td>R600</td></tr><tr><td>Online payment integration</td><td>R600</td></tr><tr><td>Customer registration / login</td><td>R600</td></tr><tr><td>Customer dashboard</td><td>R900</td></tr>
+      </tbody></table></div>
+      <p class="disclaimer">Booking/contact forms are available from R400 as shown in the main price list. Advanced booking, payment, user-account and dashboard functionality is quoted separately. Avoid charging twice for the same functionality.</p>
+    </div>
+  </section>
+
+  <section class="section" id="monthly" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">05 // Ongoing support</div><h2>Support after <span class="accent">launch.</span></h2><p>Optional recurring services. Confirm exactly what is included, response times, storage limits and exclusions in the service agreement.</p></div>
+      <div class="table-wrap reveal"><table class="feature-table"><thead><tr><th>Service</th><th>Monthly price</th></tr></thead><tbody><tr><td>Hosting + SSL (where supported)</td><td>R150 / month</td></tr><tr><td>Website maintenance</td><td>R250 / month</td></tr><tr><td>Website backups</td><td>R100 / month</td></tr><tr><td>Security monitoring</td><td>R150 / month</td></tr><tr><td>Content updates</td><td>R200 / month</td></tr><tr><td>Full website management</td><td>R450 / month</td></tr></tbody></table></div>
+      <p class="disclaimer">Monthly services are optional and may depend on the hosting platform and access provided. Third-party hosting, domain renewals, premium tools and emergency work may cost extra. Do not promise continuous security monitoring unless you have the tools and process to deliver it.</p>
+    </div>
+  </section>
+
+  <section class="section security" id="security">
+    <div class="wrap security-grid">
+      <div class="reveal"><div class="eyebrow">06 // Security-minded development</div><h2 style="font:700 clamp(2rem,4vw,3.3rem)/1.1 'Space Grotesk';letter-spacing:-.04em">Good design matters.<br><span class="accent">So does security.</span></h2><p style="color:var(--muted)">With a cybersecurity learning background, I bring security awareness into the development process. The exact controls depend on the platform, project scope and hosting environment.</p><div class="hero-actions"><a class="btn btn-primary" href="#contact">Discuss your project ↗</a></div></div>
+      <div class="security-panel reveal"><div class="eyebrow">BUILD CHECKLIST // PROJECT DEPENDENT</div><div class="security-row"><span>HTTPS / SSL configuration</span><b class="status">CHECKED</b></div><div class="security-row"><span>Responsive testing</span><b class="status">CHECKED</b></div><div class="security-row"><span>Form input validation</span><b class="status">WHEN APPLICABLE</b></div><div class="security-row"><span>Access & permissions review</span><b class="status">WHEN APPLICABLE</b></div><div class="security-row"><span>Backup planning</span><b class="status">BY AGREEMENT</b></div><div class="security-row"><span>Security review</span><b class="status">SCOPE-BASED</b></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">07 // The process</div><h2>From first message to <span class="accent">live website.</span></h2><p>A straightforward process, clear communication and agreed deliverables at every stage.</p></div>
+      <div class="steps">
+        <div class="step reveal"><div class="step-num">01 / DISCOVER</div><h3>Tell me your idea</h3><p>We discuss your business, audience, goals and required features.</p></div>
+        <div class="step reveal"><div class="step-num">02 / QUOTE</div><h3>Agree the scope</h3><p>You receive a written quotation, timeline and service terms.</p></div>
+        <div class="step reveal"><div class="step-num">03 / BUILD</div><h3>Design & develop</h3><p>Work starts after the agreed deposit and content handover.</p></div>
+        <div class="step reveal"><div class="step-num">04 / REVIEW</div><h3>Test & refine</h3><p>You review the preview and request changes within the agreed scope.</p></div>
+        <div class="step reveal"><div class="step-num">05 / LAUNCH</div><h3>Go live</h3><p>Final payment, deployment and agreed access handover.</p></div>
+      </div>
+      <div class="card reveal" style="margin-top:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap"><div><h3 style="margin-bottom:4px">Simple payment terms</h3><p>Standard projects: 50% deposit to schedule the work and 50% before final handover or launch, as stated in your quotation.</p></div><span class="tag">50% DEPOSIT / 50% FINAL</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">08 // About</div><h2>Built by a developer who <span class="accent">cares about the details.</span></h2><p>I'm Katlego Kekana, a web developer and cybersecurity student building practical digital experiences for businesses and individuals.</p></div>
+      <div class="cards">
+        <article class="card reveal"><div class="card-icon">✳</div><h3>Personal collaboration</h3><p>You work directly with the person building your website, with clear communication from start to finish.</p></article>
+        <article class="card reveal"><div class="card-icon">⌘</div><h3>Practical solutions</h3><p>Projects are shaped around what your business needs, not unnecessary features or confusing jargon.</p></article>
+        <article class="card reveal"><div class="card-icon">⬡</div><h3>Security awareness</h3><p>Security is considered throughout the build, with suitable measures agreed for each project.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="testimonials" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">09 // Client feedback</div><h2>Real projects. <span class="accent">Real feedback.</span></h2><p>Honest feedback from people who have worked with KEKANA.DEV. Every review is checked and approved before it appears here.</p></div>
+      <div class="reviews-grid" id="publicReviews" aria-live="polite"><div class="review-empty">Loading approved client reviews…</div></div>
+      <div class="review-form-wrap">
+        <div class="review-panel reveal"><h3>Share your experience</h3><p style="color:var(--muted);font-size:.9rem">Completed a project with KEKANA.DEV? Your feedback helps future clients make informed decisions. Reviews are submitted privately and only published after approval.</p>
+          <form class="review-form" id="clientReviewForm">
+            <div class="field"><label for="reviewName">Your name *</label><input id="reviewName" name="name" maxlength="70" required autocomplete="name" placeholder="Your name"></div>
+            <div class="field"><label for="reviewProject">Project type *</label><select id="reviewProject" name="project" required><option value="">Select project</option><option>Business website</option><option>Landing page</option><option>Online store</option><option>Website redesign</option><option>Other</option></select></div>
+            <div class="field"><label for="reviewRating">Your rating *</label><select id="reviewRating" name="rating" required><option value="">Choose rating</option><option value="5">5 — Excellent</option><option value="4">4 — Very good</option><option value="3">3 — Good</option><option value="2">2 — Fair</option><option value="1">1 — Poor</option></select></div>
+            <div class="field"><label for="reviewPermission">May we publish your name? *</label><select id="reviewPermission" name="permission" required><option value="">Choose one</option><option value="yes">Yes, publish my name</option><option value="no">No, show me as a client</option></select></div>
+            <div class="field full"><label for="reviewText">Your feedback *</label><textarea id="reviewText" name="review" required minlength="15" maxlength="1000" placeholder="Tell us about your experience working with KEKANA.DEV…"></textarea></div>
+            <p class="form-note">Please only submit feedback about a genuine project. Your review will remain unpublished until it has been approved. Do not include private or sensitive information.</p>
+            <p class="review-status" id="reviewFormStatus" role="status"></p>
+            <button class="btn btn-primary form-submit" type="submit">Submit review for approval ↗</button>
+          </form>
+        </div>
+        <aside class="review-panel reveal"><h3>Our review promise</h3><p style="color:var(--muted);font-size:.9rem">We do not automatically publish submissions. KEKANA.DEV reviews each submission first, and only approved reviews appear publicly.</p><div class="security-row"><span>Review submission</span><b class="status">PRIVATE</b></div><div class="security-row"><span>Publication</span><b class="status">BY APPROVAL</b></div><div class="security-row"><span>Permission</span><b class="status">REQUIRED</b></div></aside>
+      </div>
+      <details class="review-admin"><summary>Owner area · Review moderation</summary>
+        <p style="color:var(--muted);font-size:.85rem">For KEKANA.DEV owner use only. Enter the admin key configured in Cloudflare as a secret. Never put the key in the website source code.</p>
+        <div class="admin-controls"><input id="reviewAdminKey" type="password" autocomplete="current-password" placeholder="Admin key" aria-label="Admin key"><button class="btn btn-ghost" type="button" id="loadPendingReviews">Load pending reviews</button></div>
+        <div class="admin-list" id="pendingReviews" aria-live="polite"></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">10 // FAQ</div><h2>Questions, <span class="accent">answered.</span></h2></div>
+      <div class="faq-list reveal">
+        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>How long does a website take to build?</span><span>＋</span></button><div class="faq-a">It depends on the number of pages, features, content readiness and feedback turnaround. A timeline will be included in your quotation before work begins.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Do I need to buy a domain?</span><span>＋</span></button><div class="faq-a">A custom domain is recommended. Ideally, the domain is registered in your name and account. I can help connect it to your website. Domain registration and renewal fees are separate unless your quote says otherwise.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>How do payments work?</span><span>＋</span></button><div class="faq-a">The standard arrangement is a 50% deposit before work starts and the remaining 50% before final handover or launch. The exact terms appear in your quotation.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Can you redesign my existing website?</span><span>＋</span></button><div class="faq-a">Yes. Share your current website and explain what you want improved. I will review the scope and provide a quotation.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Will my website work on mobile phones?</span><span>＋</span></button><div class="faq-a">Responsive design is included in the website packages. The site will be tested across common screen sizes, within the agreed scope.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Who owns the website after completion?</span><span>＋</span></button><div class="faq-a">Ownership, source files, third-party licences, hosting and account access are confirmed in the service agreement. Clients should retain ownership of their domain and key business accounts.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Do you offer maintenance and hosting?</span><span>＋</span></button><div class="faq-a">Optional hosting assistance and maintenance plans are available. The exact service, limits, renewal terms and exclusions will be explained before you subscribe.</div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false"><span>Can I request extra features later?</span><span>＋</span></button><div class="faq-a">Yes. Additional features can be quoted separately. Some changes may require new integrations, subscriptions or changes to the original project scope.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">11 // Start a project</div><h2>Have an idea? <span class="accent">Let's build it.</span></h2><p>Tell me a little about your project. Submit the form to open WhatsApp with your enquiry ready to send.</p></div>
+      <div class="contact-grid">
+        <div class="contact-box reveal"><h3 style="font:700 1.35rem 'Space Grotesk';margin-top:0">Let's talk</h3><p style="color:var(--muted);font-size:.9rem">Have questions or want a quote? Get in touch directly.</p>
+          <a class="contact-link" href="https://wa.me/27681328187" target="_blank" rel="noopener"><span class="card-icon" style="margin:0">◉</span><span><b>WhatsApp / Call</b><small>068 132 8187</small></span></a>
+          <div class="contact-link"><span class="card-icon" style="margin:0">⌖</span><span><b>Based in South Africa</b><small>Working with clients remotely</small></span></div>
+          <div class="contact-link"><span class="card-icon" style="margin:0">◷</span><span><b>Free initial consultation</b><small>Discuss your goals and project scope</small></span></div>
+          <p class="disclaimer">Email contact can be added here once you have a dedicated business email address.</p>
+        </div>
+        <div class="contact-box reveal">
+          <form id="enquiryForm">
+            <div class="field"><label for="name">Your name *</label><input id="name" name="name" required autocomplete="name" placeholder="Full name"></div>
+            <div class="field"><label for="business">Business name</label><input id="business" name="business" autocomplete="organization" placeholder="Business (optional)"></div>
+            <div class="field"><label for="phone">Your WhatsApp number</label><input id="phone" name="phone" autocomplete="tel" placeholder="e.g. 07x xxx xxxx"></div>
+            <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+            <div class="field"><label for="service">What do you need? *</label><select id="service" name="service" required><option value="">Select a service</option><option>Landing page</option><option>Business website</option><option>Online store / e-commerce</option><option>Booking or contact form</option><option>Website redesign</option><option>Website maintenance / security</option><option>Other / not sure yet</option></select></div>
+            <div class="field"><label for="budget">Estimated budget</label><select id="budget" name="budget"><option value="">Choose a range</option><option>Under R1,000</option><option>R1,000 – R2,500</option><option>R2,500 – R5,000</option><option>R5,000+</option><option>Not sure yet</option></select></div>
+            <div class="field full"><label for="message">Tell me about your project *</label><textarea id="message" name="message" required placeholder="What does your business do? What should the website help you achieve? Any features you need?"></textarea></div>
+            <p class="form-note">This form does not store or submit your details to this website. It prepares a WhatsApp message for you to review and send. By continuing, you choose to share the details with KEKANA.DEV through WhatsApp.</p>
+            <button class="btn btn-primary form-submit" type="submit">Send enquiry on WhatsApp ↗</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-main"><div><a class="logo" href="#home">KEKANA<span>.DEV</span></a><p style="color:var(--muted);font-size:.85rem;max-width:330px">Websites that work. Built with security in mind.</p></div><div class="footer-links"><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> KEKANA.DEV · KATLEGO KEKANA</span><span>WEB DESIGN // DEVELOPMENT // SECURITY-MINDED BUILDS</span></div>
+  </div>
+</footer>
+<a class="whatsapp-float" href="https://wa.me/27681328187" target="_blank" rel="noopener" aria-label="Chat with KEKANA.DEV on WhatsApp">◉ <span>WhatsApp us</span></a>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.textContent = '☰';
+  }));
+  document.querySelectorAll('.faq-q').forEach(button => button.addEventListener('click', () => {
+    const item = button.closest('.faq-item');
+    const open = item.classList.toggle('open');
+    button.setAttribute('aria-expanded', String(open));
+  }));
+  document.querySelectorAll('[data-package]').forEach(button => button.addEventListener('click', () => {
+    const service = document.getElementById('service');
+    const value = button.getAttribute('data-package');
+    const option = [...service.options].find(o => o.text.toLowerCase().includes(value.split(' ')[0].toLowerCase()));
+    if (option) service.value = option.value;
+  }));
+  document.getElementById('enquiryForm').addEventListener('submit', event => {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const lines = [
+      'Hello KEKANA.DEV! I would like to enquire about a website project.',
+      '',
+      `Name: ${data.get('name')}`,
+      `Business: ${data.get('business') || 'Not provided'}`,
+      `WhatsApp: ${data.get('phone') || 'Not provided'}`,
+      `Email: ${data.get('email') || 'Not provided'}`,
+      `Service: ${data.get('service')}`,
+      `Budget: ${data.get('budget') || 'Not specified'}`,
+      '',
+      `Project details: ${data.get('message')}`
+    ];
+    window.open('https://wa.me/27681328187?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Client feedback: submissions are stored by the Cloudflare Worker API; public display is approved-only.
+  const reviewApi = '/api/reviews';
+  const publicReviews = document.getElementById('publicReviews');
+  const reviewForm = document.getElementById('clientReviewForm');
+  const reviewStatus = document.getElementById('reviewFormStatus');
+  const escapeReviewText = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  function renderPublicReviews(items) {
+    publicReviews.replaceChildren();
+    if (!items.length) { const empty=document.createElement('div'); empty.className='review-empty'; empty.textContent='No approved reviews yet. If you have completed a project with us, you can be the first to share your experience.'; publicReviews.append(empty); return; }
+    items.forEach(item => {
+      const card=document.createElement('article'); card.className='review-card reveal visible';
+      const stars=document.createElement('div'); stars.className='review-stars'; stars.setAttribute('aria-label', `${item.rating} out of 5 stars`); stars.textContent='★'.repeat(Number(item.rating))+'☆'.repeat(5-Number(item.rating));
+      const quote=document.createElement('blockquote'); quote.textContent=`“${item.review}”`;
+      const meta=document.createElement('div'); meta.className='review-meta'; meta.textContent=`${item.name} · ${item.project}`;
+      card.append(stars,quote,meta); publicReviews.append(card);
+    });
+  }
+  async function fetchApprovedReviews() {
+    try { const response=await fetch(reviewApi); if(!response.ok) throw new Error('Could not load reviews'); const data=await response.json(); renderPublicReviews(data.reviews || []); }
+    catch(error) { publicReviews.innerHTML='<div class="review-empty">Reviews are temporarily unavailable. Please try again later.</div>'; }
+  }
+  reviewForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    const submit=reviewForm.querySelector('button[type="submit"]'); submit.disabled=true; reviewStatus.textContent='Submitting your review…';
+    const form=new FormData(reviewForm);
+    const payload={name:form.get('permission')==='yes'?form.get('name'):'Anonymous client',project:form.get('project'),rating:Number(form.get('rating')),review:form.get('review'),permission:form.get('permission')==='yes'};
+    try {
+      const response=await fetch(reviewApi,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+      const result=await response.json(); if(!response.ok) throw new Error(result.error || 'Submission failed');
+      reviewForm.reset(); reviewStatus.textContent='Thank you. Your review has been received and is waiting for approval.';
+    } catch(error) { reviewStatus.textContent=error.message || 'We could not submit your review. Please try again.'; }
+    finally { submit.disabled=false; }
+  });
+  const adminKey=document.getElementById('reviewAdminKey');
+  document.getElementById('loadPendingReviews').addEventListener('click', loadPendingReviews);
+  async function adminRequest(path, method='GET') {
+    const key=adminKey.value.trim(); if(!key) throw new Error('Enter the admin key first.');
+    const response=await fetch(`${reviewApi}${path}`,{method,headers:{'Authorization':`Bearer ${key}`,'Content-Type':'application/json'}});
+    const data=await response.json(); if(!response.ok) throw new Error(data.error || 'Admin request failed'); return data;
+  }
+  async function loadPendingReviews() {
+    const list=document.getElementById('pendingReviews'); list.textContent='Loading…';
+    try { const data=await adminRequest('/pending'); list.replaceChildren(); if(!data.reviews.length){list.textContent='No pending reviews.';return;}
+      data.reviews.forEach(item=>{
+        const row=document.createElement('div'); row.className='admin-review';
+        const details=document.createElement('div'); const title=document.createElement('strong'); title.textContent=`${item.name} · ${item.project} · ${item.rating}/5`; const body=document.createElement('p'); body.textContent=item.review; details.append(title,body);
+        const actions=document.createElement('div'); actions.className='admin-actions';
+        const approve=document.createElement('button'); approve.className='approve'; approve.textContent='Approve'; approve.addEventListener('click',()=>moderateReview(item.id,'approve'));
+        const reject=document.createElement('button'); reject.textContent='Delete'; reject.addEventListener('click',()=>moderateReview(item.id,'delete'));
+        actions.append(approve,reject); row.append(details,actions); list.append(row);
+      });
+    } catch(error) { list.textContent=error.message; }
+  }
+  async function moderateReview(id, action) { try { await adminRequest(`/${encodeURIComponent(id)}/${action}`,'POST'); await loadPendingReviews(); await fetchApprovedReviews(); } catch(error) { alert(error.message); } }
+  fetchApprovedReviews();
+
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+  }), {threshold: .12});
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
